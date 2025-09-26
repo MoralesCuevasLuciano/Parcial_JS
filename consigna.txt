@@ -1,0 +1,48 @@
+1° Examen Parcial
+
+
+Importante: 
+Crear un proyecto nuevo en el disco D. Crear dentro un index.html, style.css y app.js
+Agregar un comentario con su nombre, apellido, DNI y número de comisión al inicio del HTML.
+Recordar guardar las actualizaciones de código o activar el Auto Save de VSC. Es responsabilidad del alumno verificar que versión del proyecto se entrega. Una vez enviado el examen, no se aceptarán cambios sin excepción. 
+Todo código comentado no será corregido sin excepción. 
+Luego de crear el proyecto, agregar un archivo db.json cargado inicialmente con los siguientes datos: Click aquí
+
+El objetivo es construir una aplicación que permita visualizar, agregar, modificar y eliminar profesores, reflejando todos los cambios directamente en el HTML. Para esto, se solicita:
+
+(20 puntos) Operación GET
+
+Mostrar en la página todos los profesores almacenados en el servidor al cargar la aplicación.
+Cada profesor debe mostrarse en una tarjeta con su nombre, edad y materia que dicta.
+
+(20 puntos) Operación POST
+
+Al enviar un formulario, se debe agregar un nuevo profesor al servidor.
+El nuevo profesor debe aparecer inmediatamente en pantalla.
+Validar que el nombre y la materia no estén vacíos antes de enviarlo.
+
+(20 puntos) Operación PUT
+
+Incluir un botón "Editar" en cada tarjeta.
+Al presionarlo, los datos del profesor deben cargarse en el formulario.
+Al guardar, se debe enviar la actualización al servidor y reflejarse inmediatamente en el HTML.
+
+(20 puntos) Operación DELETE
+
+Incluir un botón "Eliminar" en cada tarjeta.
+Al presionarlo, el profesor debe borrarse tanto del servidor como del HTML.
+
+
+
+
+Requisitos obligatorios
+
+Para cada petición HTTP se debe usar fetch con async/await.
+
+La nota máxima alcanzable sin Flexbox o CSS Grid será 8 puntos. El uso correcto de estas herramientas y de etiquetas semánticas habilitará hasta 10 puntos.
+
+Se priorizará funcionalidad antes de estilos. 
+
+Los estilos dados mediante CSS no serán un requerimiento obligatorio para aprobar, pero se premiará una visualización cómoda y entendible.
+
+El comando para ejecutar el servidor en json-server es: json-server --watch db.json --port 3000

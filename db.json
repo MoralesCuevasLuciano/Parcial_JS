@@ -1,0 +1,28 @@
+{
+  "profesores": [
+    {
+      "nombre": "Adrian",
+      "edad": "44",
+      "materia": "Base de Datos",
+      "id": "def8"
+    },
+    {
+      "nombre": "Joni",
+      "edad": "29",
+      "materia": "Programacion V",
+      "id": "a8e5"
+    },
+    {
+      "nombre": "Messi",
+      "edad": "38",
+      "materia": "Futbol",
+      "id": "ce8c"
+    },
+    {
+      "id": "4c65",
+      "nombre": "Julio",
+      "edad": "44",
+      "materia": "Matematica"
+    }
+  ]
+}
